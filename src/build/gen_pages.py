@@ -108,10 +108,16 @@ with sync_playwright() as p:
         fr = grab(pg, 'http://localhost:8765/fr/index.html', 'journal/' + q['fr'])
         first = lambda c: next(x for x in c['b'] if isinstance(x, str))
         ep, fp = 'journal/%s/' % q['id'], 'fr/journal/%s/' % q['fr']
-        page(EN_HOME, 'en', 'journal/' + q['id'], ep, ep, fp, '%s · Studio Directive Journal | Alain Courchesne' % q['en']['t'],
-             clip(first(q['en'])), None, en, fp)
-        page(FR_HOME, 'fr', 'journal/' + q['fr'], fp, ep, fp, '%s · Journal Studio Directive | Alain Courchesne' % q['frc']['t'],
-             clip(first(q['frc'])), None, fr, '../' + ep)
+        def bl(c, url, lang):
+            return {"@context": "https://schema.org", "@type": "BlogPosting", "headline": c['t'],
+                    "description": c.get('md') or clip(first(c)), "url": BASE + url, "inLanguage": lang,
+                    "datePublished": q.get('pub'), "mainEntityOfPage": BASE + url,
+                    "author": {"@type": "Person", "name": "Alain Courchesne", "url": BASE},
+                    "publisher": {"@type": "Organization", "name": "Studio Directive", "url": BASE}}
+        page(EN_HOME, 'en', 'journal/' + q['id'], ep, ep, fp, q['en'].get('mt') or '%s · Studio Directive Journal | Alain Courchesne' % q['en']['t'],
+             q['en'].get('md') or clip(first(q['en'])), None, en, fp, bl(q['en'], ep, 'en-CA'))
+        page(FR_HOME, 'fr', 'journal/' + q['fr'], fp, ep, fp, q['frc'].get('mt') or '%s · Journal Studio Directive | Alain Courchesne' % q['frc']['t'],
+             q['frc'].get('md') or clip(first(q['frc'])), None, fr, '../' + ep, bl(q['frc'], fp, 'fr-CA'))
         urls.append((ep, fp))
     b.close()
 
