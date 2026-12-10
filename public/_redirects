@@ -1,0 +1,4 @@
+/fr/img/*    /img/:splat    200
+/fr/fonts/*  /fonts/:splat  200
+/fr/data.js  /data.js       200
+/fr/i18n.js  /i18n.js       200
