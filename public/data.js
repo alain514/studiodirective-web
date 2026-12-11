@@ -15,7 +15,7 @@ window.SD = {
   about: [
     'Art is design — design is art.',
     'Talent is only the starting point. It takes discipline, technical knowledge and mastery of the creative process to turn imagination into something meaningful and functional. Good design looks effortless, as if it could never have been any other way.',
-    'For twenty years, I’ve brought ideas to life through brands, interiors, furniture and products that people want in their lives. Along the way, I’ve earned awards in design, creative leadership and entrepreneurship, built brands and pitched on Dragons’ Den. I bring to every project the imagination of a designer, the vision of a creative director and the perspective of an entrepreneur.'
+    'For twenty years, I’ve brought ideas to life through brands, interiors, furniture and products that people want in their lives. Along the way, I’ve earned awards in design, creative leadership and entrepreneurship, built brands and pitched on Dragons’ Den. I bring to every project the imagination of a designer, the judgment of a design director and the perspective of an entrepreneur.'
   ],
   four: [
     ['Who', 'Brands that make things, from furniture and home to retail and consumer products, with a team in place and a project that needs direction.'],
