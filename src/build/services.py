@@ -33,7 +33,7 @@ SERVICES = [
          "cta": "Parlons de votre équipe"},
   "cta": "Let’s talk about your team"},
  {"id": "creative-design-consulting", "k": "project", "nav": "Project Direction",
-  "h1": "Creative Direction & Design Consulting", "h2": "Project Direction",
+  "h1": "Creative Direction & Design Consulting", "h1l": ["Creative Direction &", "Design Consulting"], "h2": "Project Direction",
   "mt": "Creative Direction & Product Development | Studio Directive",
   "md": "Project-based design and creative direction for businesses developing new product lines, furniture collections, brand collaborations and commercial environments.",
   "stype": "Creative direction and design consulting",
@@ -49,7 +49,7 @@ SERVICES = [
                                      "My creative process follows five phases: programming, concept, development, detailing and realization. Depending on the mandate, I work directly on the design or lead its development as design director, alongside designers, manufacturers and specialists.",
                                      "Based in Montréal, I work locally and internationally, in English and French."]]]],
   "fr": {"id": "conseil-en-design", "nav": "Direction de projet", "back": "Expertise",
-         "h1": "Direction de création et conseil en design", "h2": "Direction de projet",
+         "h1": "Direction de création et conseil en design", "h1l": ["Direction de création", "et conseil en design"], "h2": "Direction de projet",
          "mt": "Direction de création et développement de produits | Studio Directive",
          "md": "Direction du design et de création pour les entreprises qui développent de nouvelles gammes de produits, des collections de mobilier, des collaborations entre marques ou des espaces commerciaux.",
          "stype": "Direction de création et conseil en design",
@@ -66,3 +66,109 @@ SERVICES = [
                                                       "Établi à Montréal, je travaille avec des clients d’ici et d’ailleurs, en français et en anglais."]]]],
          "cta": "Parlons de votre projet"},
   "cta": "Let’s talk about your project"}]
+
+# Hospitality and retail interiors (Space discipline page), approved Dec 16, 2026
+SERVICES.append({
+ "id": "commercial-interior-design",
+ "k": "space",
+ "nav": "Hospitality and Retail Design",
+ "h1": "Hospitality and Retail Design",
+ "h2": "Space",
+ "mt": "Hospitality and Retail Interior Design, Montréal | Studio Directive",
+ "md": "Design direction for restaurants, cafés and shops: the interior, the identity and the objects, designed as one by an NCIDQ-certified design director in Montréal.",
+ "stype": "Hospitality and retail interior design",
+ "intro": [
+  "A restaurant, a café or a shop is experienced as a whole: the room, the sign, the counter, the cup and the bag that leaves with the customer.",
+  "I design these elements as one. The interior, the identity and the objects, under a single point of view."
+ ],
+ "sections": [
+  [
+   "What I do",
+   [
+    "ul",
+    [
+     "Concept, space planning and interior design.",
+     "Finishes, lighting, furniture and custom millwork.",
+     "Visual identity, carried through signage and the website.",
+     "Signature objects and retail displays, from the counter to the shelf.",
+     "Construction documents, ready for your contractor."
+    ]
+   ]
+  ],
+  [
+   "Who I work with",
+   [
+    "p",
+    [
+     "Restaurants, cafés, boutiques and studios that want a space with a distinct point of view, whether opening a first location or reworking an existing one."
+    ]
+   ]
+  ],
+  [
+   "How I work",
+   [
+    "p",
+    [
+     "Every project is designed personally, from first concept to construction documents, following my five phases: programming, concept, development, detailing and realization.",
+     "I have taken a product from first sketch to international retail, so commercial performance is part of every design decision.",
+     "As an NCIDQ-certified interior designer, I have designed restaurants, gyms, offices and private homes. My work has received the Grands Prix du Design and the iF Home Style Award, and has been featured in House & Home."
+    ]
+   ]
+  ]
+ ],
+ "fr": {
+  "id": "design-interieur-commercial",
+  "nav": "Design pour la restauration et le commerce",
+  "back": "Expertise",
+  "h1": "Design pour la restauration et le commerce",
+  "h2": "Espace",
+  "mt": "Design intérieur de restaurants, cafés et boutiques à Montréal | Studio Directive",
+  "md": "Direction du design pour les restaurants, cafés et boutiques : l’intérieur, l’identité et l’objet, conçus comme un tout par un directeur du design certifié NCIDQ à Montréal.",
+  "stype": "Design intérieur de restaurants et de commerces",
+  "intro": [
+   "Un restaurant, un café ou une boutique se vit comme un tout : la salle, l’enseigne, le comptoir, la tasse et le sac qui repart avec le client.",
+   "Je conçois ces éléments comme un tout. L’intérieur, l’identité et l’objet, sous un même point de vue."
+  ],
+  "sections": [
+   [
+    "Ce que je fais",
+    [
+     "ul",
+     [
+      "Concept, planification de l’espace et design intérieur.",
+      "Finis, éclairage, mobilier et ébénisterie sur mesure.",
+      "Identité visuelle, déclinée sur l’enseigne et le site Web.",
+      "Objets signature et présentoirs, du comptoir à la tablette.",
+      "Plans et devis prêts pour votre entrepreneur."
+     ]
+    ]
+   ],
+   [
+    "Avec qui je travaille",
+    [
+     "p",
+     [
+      "Des restaurants, des cafés, des boutiques et des studios qui veulent un lieu au point de vue affirmé, qu’il s’agisse d’une première adresse ou du réaménagement d’un espace existant."
+     ]
+    ]
+   ],
+   [
+    "Comment je travaille",
+    [
+     "p",
+     [
+      "Je conçois personnellement chaque projet, du premier concept aux plans et devis, selon mes cinq phases : Programmation, Concept, Développement, Mise au point technique et Réalisation.",
+      "J’ai mené un produit du premier croquis jusqu’à la vente au détail à l’international. La performance commerciale fait donc partie de chaque décision de design.",
+      "Designer d’intérieur certifié NCIDQ, j’ai conçu des restaurants, des centres d’entraînement, des bureaux et des résidences. Mon travail a été récompensé aux Grands Prix du Design et par l’iF Home Style Award, et publié dans House & Home."
+     ]
+    ]
+   ]
+  ],
+  "cta": "Parlons de votre projet"
+ },
+ "cta": "Let’s talk about your project"
+})
+
+# Selected work shown on the Hospitality and Retail page
+SERVICES[2]['work']=['office','green-house','furniture','victorian']
+SERVICES[2]['alt']='project'
